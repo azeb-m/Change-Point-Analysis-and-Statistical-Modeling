@@ -1,0 +1,89 @@
+
+BRENT OIL PRICES - CHANGE POINT ANALYSIS REPORT
+============================================================
+
+1. EXECUTIVE SUMMARY
+============================================================
+
+This analysis investigates structural changes in Brent crude oil prices from 
+2012-01-03 to 2022-09-30. Using Bayesian and statistical methods,
+we detect significant change points and correlate them with major geopolitical
+and economic events.
+
+2. DATA OVERVIEW
+============================================================
+
+- Analysis Period: 2012-01-03 to 2022-09-30
+- Total Days Analyzed: 2,729
+- Average Price: $73.92
+- Price Range: $9.12 - $133.18
+- Events Analyzed: 12 major events
+
+3. METHODOLOGY
+============================================================
+
+A. Statistical Methods:
+   - Rolling statistics (30-day window)
+   - Z-score analysis (threshold: 2.5)
+   - Detection of significant price deviations
+
+B. Bayesian Methods: Not Available
+   - Bayesian change point model using PyMC3
+   - MCMC sampling with N/A draws
+   - Posterior analysis of change point location
+
+4. KEY FINDINGS
+============================================================
+
+
+A. STATISTICAL ANALYSIS:
+   - Detected 5 significant change periods
+   - Main statistical change point: 2012-04-18
+   - Significance (z-score): 2.64
+   - Price at change: $115.18
+
+5. EVENT CORRELATION
+============================================================
+
+
+Top Events by Proximity to Change Points:
+============================================================
+
+6. INSIGHTS AND RECOMMENDATIONS
+============================================================
+
+A. For Investors:
+   - Monitor periods following detected change points for regime shifts
+   - Consider hedging strategies around major geopolitical events
+   - Use statistical thresholds (z > 2.5) to identify significant movements
+
+B. For Policymakers:
+   - Note the impact of Conflict, OPEC Decision, Sanctions, Economic, Policy events on oil prices
+   - Consider stabilization measures during volatile periods
+   - Monitor OPEC decisions and geopolitical conflicts closely
+
+C. For Energy Companies:
+   - Adjust procurement strategies around detected change points
+   - Consider inventory management during high-volatility periods
+   - Monitor event timelines for operational planning
+
+7. LIMITATIONS AND ASSUMPTIONS
+============================================================
+
+- Analysis assumes daily closing prices capture relevant market dynamics
+- Correlation with events does not imply causation
+- Model assumes at most one major structural change in analyzed period
+- External factors (USD strength, alternative energy) not explicitly modeled
+- Results based on historical data; future performance may differ
+
+8. GENERATED OUTPUT FILES
+============================================================
+
+1. exploratory_analysis.png - Price, returns, and volatility visualization
+2. bayesian_results.png - Bayesian analysis results (if available)
+3. combined_results.png - All change points and events visualization
+4. This report - Comprehensive analysis summary
+
+============================================================
+REPORT GENERATED: 2026-02-06 10:23:50
+============================================================
