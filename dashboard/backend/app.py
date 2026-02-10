@@ -9,12 +9,16 @@ app = Flask(__name__)
 CORS(app)
 
 # Load data
-df = pd.read_csv('../data/brent_prices.csv')
+# Use correct relative path
+import os
+data_path = os.path.join(os.path.dirname(__file__), '..', '..', 'data', 'raw', 'BrentOilPrices.csv')
+df = pd.read_csv(data_path)
 df['Date'] = pd.to_datetime(df['Date'])
 df.set_index('Date', inplace=True)
 
 # Load events
-events_df = pd.read_csv('../data/events.csv')
+event_path = os.path.join(os.path.dirname(__file__), '..', '..', 'data', 'events.csv')
+events_df = pd.read_csv(event_path)
 events_df['date'] = pd.to_datetime(events_df['date'])
 
 # Load change point results
